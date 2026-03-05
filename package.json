@@ -1,0 +1,26 @@
+{
+  "name": "dbfp1",
+  "version": "1.0.0",
+  "description": "練習用１’",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ungorrila/DBfP1.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Ungorrila/DBfP1/issues"
+  },
+  "homepage": "https://github.com/Ungorrila/DBfP1#readme",
+  "dependencies": {
+    "discord.js": "^14.25.1",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1"
+  }
+}
